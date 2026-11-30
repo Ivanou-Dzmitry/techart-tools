@@ -13,7 +13,7 @@ CHECKER_DIR = os.path.join(os.path.dirname(__file__), "checkers")
 TEXTURE_DIR = os.path.join(os.path.dirname(__file__), "textures")
 
 TECHART_URL = "https://www.frosofco.com/other/techart-tools"
-TECHART_VERSION = "0.42.3"
+TECHART_VERSION = "0.42.4"
 
 
 def wrap_text_for_region(context, text, min_chars=20):
@@ -708,9 +708,7 @@ class UVTT_OT_auto_uv(bpy.types.Operator):
                     _translate_island(faces, uv_layer, Vector((3.0 * index, 0.0)))
             bmesh.update_edit_mesh(obj.data)
 
-        bpy.ops.uv.pack_islands(
-            rotate=False, scale=True, merge_overlapping=False, margin=margin
-        )
+        bpy.ops.uv.pack_islands(rotate=False, scale=True, margin=margin)
 
         shells = 0
         for obj in objects:
