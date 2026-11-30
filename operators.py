@@ -13,7 +13,7 @@ CHECKER_DIR = os.path.join(os.path.dirname(__file__), "checkers")
 TEXTURE_DIR = os.path.join(os.path.dirname(__file__), "textures")
 
 TECHART_URL = "https://www.frosofco.com/other/techart-tools"
-TECHART_VERSION = "0.42.1"
+TECHART_VERSION = "0.42.2"
 
 
 def wrap_text_for_region(context, text, min_chars=20):
@@ -686,7 +686,28 @@ class UVTT_OT_auto_uv(bpy.types.Operator):
 
         bpy.ops.mesh.select_all(action="SELECT")
         bpy.ops.uv.cube_project()
-        bpy.ops.uv.pack_islands(rotate=False, scale=True, margin=margin)
+
+        # Cube projection drops opposite faces (+X/-X, ...) on exactly the
+        # same UV spot, and packing can then treat them as one island. Move
+        # every island that sits on another's footprint out of the way first.
+        for obj in objects:
+            bm = bmesh.from_edit_mesh(obj.data)
+            uv_layer = bm.loops.layers.uv.active
+            if uv_layer is None:
+                continue
+            seen = {}
+            for island in _uv_islands_from_faces(list(bm.faces), uv_layer):
+                x0, y0, x1, y1 = _uv_island_bbox(island, uv_layer)
+                key = tuple(round(v, 4) for v in (x0, y0, x1, y1))
+                count = seen.get(key, 0)
+                seen[key] = count + 1
+                if count:
+                    _translate_island(island, uv_layer, Vector((3.0 * count, 0.0)))
+            bmesh.update_edit_mesh(obj.data)
+
+        bpy.ops.uv.pack_islands(
+            rotate=False, scale=True, merge_overlapping=False, margin=margin
+        )
 
         shells = 0
         for obj in objects:
