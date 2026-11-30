@@ -1,5 +1,11 @@
 # TechArt Tools
 
+**English:** [Website](https://ivanou-dzmitry.github.io/techart-tools/) · [Beginner tutorial](https://ivanou-dzmitry.github.io/techart-tools/tutorial) · [Download / Releases](https://github.com/Ivanou-Dzmitry/techart-tools/releases/latest)
+
+**Русский:** [Сайт](https://ivanou-dzmitry.github.io/techart-tools/) · [Туториал для новичков](https://ivanou-dzmitry.github.io/techart-tools/tutorial.ru) · [Скачать / Релизы](https://github.com/Ivanou-Dzmitry/techart-tools/releases/latest)
+
+**TechArt Tools** — расширение для Blender 5.2+: технические проверки и UV-инструменты в одном месте (развёртка, texel density, QA меша, запекание AO, наборы базовых текстур, экспорт). Установка: Edit → Preferences → Get Extensions → Install from Disk, выберите `techart_tools.zip`. Подробное описание ниже — на английском.
+
 **TechArt Tools** is a Blender 5.2+ extension that brings a set of technical-art checks and UV utilities into one place. It is built for game-art and hard-surface workflows: cleaning up UVs, verifying texel density, spotting distortion and flipped normals, and running a quick QA pass on a model before it goes for feedback or export.
 
 The tool lives in two places, each opening with an **Online Guide** button linking back to this page:

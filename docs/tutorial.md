@@ -22,6 +22,8 @@ This walkthrough takes one mesh (for example a stock or AI-generated model) thro
 1. Select the object. Open **Preparation** → **Prepare Mesh**. It unhides everything, applies rotation and scale, makes sure there is a material, and turns on backface culling.
 2. Open **Checker** → **Run Check**. Green means fine; orange or red shows what to fix. Where a **Fix** button exists, press it.
 
+![3D Viewport panel: Preparation, Statistics and Checker results]({{ site.baseurl }}/images/techarttools03.jpg)
+
 ## 2. Unwrap (UV Editor)
 
 1. Enter **Edit Mode** and open the **UV Editor**.
@@ -34,11 +36,15 @@ This walkthrough takes one mesh (for example a stock or AI-generated model) thro
 2. Pick a **Texture Size** to simulate a resolution. The model and the UV Editor both update.
 3. **Remove Checker** brings back your original material.
 
+![UV Editor panel: UV Manipulation and Checkers]({{ site.baseurl }}/images/techarttools01.jpg)
+
 ## 4. Check texel density
 
 1. Open **Texel**. Press **Check** under **UV Utilization** to see how much of the 0–1 tile is used.
 2. Choose a **Map size**, select some faces and press **Get Texel**. Enter your target in **Desired texel (px/m)** and press **Set Texel** to scale UVs to it.
 3. **Check Texel Density** colors faces: green is in range, pink stretched, blue compressed.
+
+![Texel panel: Get, Set and Check Texel Density, with a Tips message]({{ site.baseurl }}/images/techarttools02.jpg)
 
 ## 5. Many identical parts? Stack them
 

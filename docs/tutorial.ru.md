@@ -22,6 +22,8 @@ title: TechArt Tools — Туториал для новичков
 1. Выберите объект. **Preparation** → **Prepare Mesh**: показывает всё скрытое, применяет поворот и масштаб, добавляет материал, включает backface culling.
 2. **Checker** → **Run Check**. Зелёное — всё в порядке, оранжевое/красное — нужно исправить. Если есть кнопка **Fix** — нажмите её.
 
+![Панель 3D Viewport: Preparation, Statistics и результаты Checker]({{ site.baseurl }}/images/techarttools03.jpg)
+
 ## 2. Развёртка (UV Editor)
 
 1. Войдите в **Edit Mode** и откройте **UV Editor**.
@@ -34,11 +36,15 @@ title: TechArt Tools — Туториал для новичков
 2. Выберите **Texture Size**, чтобы имитировать разрешение. Обновятся и модель, и UV Editor.
 3. **Remove Checker** возвращает исходный материал.
 
+![Панель UV Editor: UV Manipulation и Checkers]({{ site.baseurl }}/images/techarttools01.jpg)
+
 ## 4. Проверка texel density
 
 1. Откройте **Texel**. **UV Utilization → Check** покажет, какая часть тайла 0–1 занята.
 2. Выберите **Map size**, выделите несколько фейсов и нажмите **Get Texel**. Введите цель в **Desired texel (px/m)** и нажмите **Set Texel** — UV масштабируются под неё.
 3. **Check Texel Density** красит фейсы: зелёный — в норме, розовый — растянут, синий — сжат.
+
+![Панель Texel: Get, Set и Check Texel Density, с сообщением Tips]({{ site.baseurl }}/images/techarttools02.jpg)
 
 ## 5. Много одинаковых деталей? Сложите в стек
 
