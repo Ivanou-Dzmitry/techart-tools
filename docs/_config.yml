@@ -1,0 +1,4 @@
+theme: jekyll-theme-cayman
+title: TechArt Tools
+description: Technical art tools for UV unwrapping, texel density and mesh QA in Blender
+markdown: kramdown
