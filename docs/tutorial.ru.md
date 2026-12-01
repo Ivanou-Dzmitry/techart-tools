@@ -3,10 +3,10 @@ layout: default
 title: TechArt Tools — Туториал для новичков
 ---
 
-<p>
-<a href="{{ site.baseurl }}/">Guide</a> · <a href="{{ site.baseurl }}/tutorial.ru">Туториал</a> · <a href="{{ site.baseurl }}/checker-tutorial.ru">Checker</a>
-<span style="float:right"><a href="{{ site.baseurl }}/tutorial">ENG</a> | <b style="background:#159957;color:#fff;padding:2px 10px;border-radius:4px">RU</b></span>
-</p>
+<div class="sitenav">
+<span class="links"><a href="{{ site.baseurl }}/">Guide</a><a href="{{ site.baseurl }}/tutorial.ru" class="active">Туториал</a><a href="{{ site.baseurl }}/checker-tutorial.ru">Checker</a></span>
+<span class="lang"><a href="{{ site.baseurl }}/tutorial">ENG</a><b>RU</b></span>
+</div>
 
 # Туториал для новичков: от сырой модели до проверенного ассета, готового к текстурированию
 
