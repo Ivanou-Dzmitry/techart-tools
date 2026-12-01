@@ -3,7 +3,7 @@ layout: default
 title: TechArt Tools — Beginner Tutorial
 ---
 
-[Guide]({{ site.baseurl }}/) · **English** · [Русский]({{ site.baseurl }}/tutorial.ru)
+[Guide]({{ site.baseurl }}/) · **English** · [Русский]({{ site.baseurl }}/tutorial.ru) · [Checker tutorial]({{ site.baseurl }}/checker-tutorial)
 
 # Beginner tutorial: from a raw model to a checked, texture-ready asset
 

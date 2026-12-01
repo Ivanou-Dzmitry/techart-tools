@@ -3,7 +3,7 @@ layout: default
 title: TechArt Tools — Туториал для новичков
 ---
 
-[Guide]({{ site.baseurl }}/) · [English]({{ site.baseurl }}/tutorial) · **Русский**
+[Guide]({{ site.baseurl }}/) · [English]({{ site.baseurl }}/tutorial) · **Русский** · [Checker для новичков]({{ site.baseurl }}/checker-tutorial.ru)
 
 # Туториал для новичков: от сырой модели до проверенного ассета, готового к текстурированию
 
